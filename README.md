@@ -120,5 +120,5 @@ flutter run
 
 ---
 > Last updated: 3 Dec 2026
-> Status: Actively maintained.
+> Status: Open for improvements.
 > Focus: Clean code & clear docs.
