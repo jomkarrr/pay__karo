@@ -117,3 +117,8 @@ flutter run
 - team_ShadowX
 
 
+
+---
+> Last updated: 3 Dec 2026
+> Status: Actively maintained.
+> Focus: Clean code & clear docs.
