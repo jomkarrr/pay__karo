@@ -120,5 +120,5 @@ flutter run
 
 ---
 > Last updated: 17 Dec 2026
-> Status: Open for improvements.
+> Status: Maintained alongside coursework.
 > Focus: Small, steady improvements.
